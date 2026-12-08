@@ -1,0 +1,1 @@
+Portfolio starter. Replace [Your Name], your.email@example.com, and social URLs. Review descriptions and mark the Kalajyothi visit accurately. Open index.html or use VS Code Live Server.
